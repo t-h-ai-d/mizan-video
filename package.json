@@ -1,0 +1,16 @@
+{
+  "name": "mizan-video",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "check": "node --check src/app.js && node --check src/core.mjs",
+    "test": "node --test src/core.test.mjs",
+    "build": "vite build",
+    "start": "vite --host 0.0.0.0"
+  },
+  "devDependencies": {
+    "vite": "^6.1.0"
+  }
+}
