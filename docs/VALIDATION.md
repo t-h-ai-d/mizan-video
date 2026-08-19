@@ -8,7 +8,8 @@ The initial syntax validation found one error in `src/app.js`: the channel-route
 
 | Check | Command | Result |
 |---|---|---|
-| Dependency install | `npm install` | Passed; 14 packages audited and no known vulnerabilities reported by npm. |
+| Initial dependency install | `npm install` | Passed; 14 packages audited and no known vulnerabilities reported by npm. |
+| Clean dependency install | `rm -rf node_modules && npm ci` | Passed; 15 packages audited and no known vulnerabilities reported by npm. |
 | Syntax check | `npm run check` | Passed. |
 | Unit tests | `npm test` | Passed: 4 tests, 0 failures. |
 | Production build | `npm run build` | Passed with Vite 6.4.3. |
